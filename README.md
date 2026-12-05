@@ -27,3 +27,6 @@ class MainApp extends StatelessWidget {
     );
   }
 }
+
+
+//flutter run -d chrome
